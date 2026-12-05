@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Victor | Fotografia — Aniversários</title>
+    <!-- Fontes Google para visual editorial -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="#hero" class="logo">João Victor | Fotografia</a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="#sobre">Sobre Mim</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#pacotes">Pacotes</a></li>
+                    <li><a href="#contato" class="nav-cta">Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <span class="eyebrow">Fotografia Documental & Afetiva</span>
+            <h1>Celebrando cada ciclo com espontaneidade</h1>
+            <p>Registros leves, modernos e cheios de emoção para eternizar festas infantis, 15 anos e comemorações em família.</p>
+            <div class="hero-actions">
+                <a href="#pacotes" class="btn btn-primary">Ver Pacotes</a>
+                <a href="#galeria" class="btn btn-outline">Explorar Galeria</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-foto">
+                    <!-- Troque o link abaixo pelo nome da sua foto (ex: src="minha-foto.jpg") -->
+                    <img src="/Imagens/Foto Eu.jpeg" alt="João Victor Fotógrafo">
+                    <div class="foto-moldura"></div>
+                </div>
+                
+                <div class="sobre-texto">
+                    <span class="eyebrow">Quem está por trás das lentes</span>
+                    <h2>Prazer, me chamo João Victor</h2>
+                    <p>Tenho 21 anos e atuo como fotógrafo a pouco mais de um ano. Acredito que um aniversário vai muito além do parabéns: são os reencontros, as risadas, os abraços apertados e a alegria de completar mais um ano de vida.</p>
+                    <p>Meu objetivo é fotografar sua celebração de forma discreta e documental, preservando cada detalhe e sentimento para que você reviva essa festa sempre que olhar o álbum.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria">
+        <div class="container">
+            <span class="eyebrow">Portfólio</span>
+            <h2>Galeria de Aniversários</h2>
+            <p class="section-desc">Clique em qualquer fotografia abaixo ou navegue pelo carrossel para ampliar e ver os detalhes.</p>
+
+            <!-- Grade Destaque (Amplia ao clicar) -->
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="/Imagens/Bolo - Lara.jpg" alt="Decoração e detalhes" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="galeria-item">
+                    <img src="/Imagens/Aniversario - Julia.jpg" alt="Hora do parabéns" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="galeria-item">
+                    <img src="/Imagens/Luigi e Luiza.jpg" alt="Bolo e decoração" class="zoomable">
+                    <div class="zoom-badge"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+
+            <!-- Carrossel Interativo (Tamanho original + Amplia ao clicar) -->
+            <div class="carousel-wrapper-outer">
+                <h3 class="carousel-title">Mais momentos registrados</h3>
+                <div class="carousel-container">
+                    <button class="carousel-btn prev" aria-label="Foto anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track">
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Aniversario - Julia 2.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Aniversario - Julia 3.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Aniversario - Lara.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Aniversario - Lara 2.jpg" alt="" class="zoomable">
+                            </div>
+                        <div class="carousel-slide">
+                                <img src="/Imagens/Isabelly.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Isabelly 2.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Luigi e Luiza 2.jpg" alt="" class="zoomable">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="/Imagens/Luigi e Luiza 3.jpg" alt="" class="zoomable">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn next" aria-label="Próxima foto">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+                <!-- Indicadores (bolinhas) do carrossel -->
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pacotes">
+        <div class="container">
+            <span class="eyebrow">Investimento</span>
+            <h2>Pacotes para Aniversários</h2>
+            <p class="section-desc">Opções pensadas para atender desde encontros íntimos até grandes comemorações.</p>
+            
+            <div class="cards">
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Pacote Essencial</h3>
+                        <p>Ideal para comemorações intimistas, almoços ou parabéns em família.</p>
+                    </div>
+                    <ul>
+                        <li>Até 2 horas de cobertura fotográfica</li>
+                        <li>Fotos da decoração e detalhes da mesa</li>
+                        <li>Registros espontâneos e hora do parabéns</li>
+                        <li>Mínimo de 45 fotos editadas em alta resolução</li>
+                        <li>Entrega via galeria online exclusiva</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$500,00</span>
+                        <a href="#contato" class="btn-card">Reservar Data</a>
+                    </div>
+                </div>
+
+                <div class="card destaque">
+                    <span class="tag-destaque">Mais Escolhido</span>
+                    <div class="card-header">
+                        <h3>Pacote Celebração</h3>
+                        <p>Perfeito para festas infantis e aniversários tradicionais com convidados.</p>
+                    </div>
+                    <ul>
+                        <li>Até 4 horas de cobertura completa</li>
+                        <li>Decoração, recepção, brincadeiras e parabéns</li>
+                        <li>Fotos posadas com familiares e convidados</li>
+                        <li>Mínimo de 100 fotos editadas em alta resolução</li>
+                        <li>Entrega via galeria online exclusiva</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$700,00</span>
+                        <a href="#contato" class="btn-card btn-card-destaque">Reservar Data</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Pacote Especial 15 Anos</h3>
+                        <p>Cobertura estendida para debutantes, baladas e grandes eventos.</p>
+                    </div>
+                    <ul>
+                        <li>Até 6 horas de cobertura fotográfica</li>
+                        <li>Making of antes da festa</li>
+                        <li>Cobertura da pista de dança e atrações</li>
+                        <li>Todas as melhores fotos editadas (mín. 200)</li>
+                        <li>Galeria online + prévia em até 48 horas úteis</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="preco">R$950,00</span>
+                        <a href="#contato" class="btn-card">Reservar Data</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagamento">
+                <div class="pagamento-icon">
+                    <i class="fa-regular fa-credit-card"></i>
+                </div>
+                <div>
+                    <h3>Condições de Pagamento</h3>
+                    <p>• <strong>10% de desconto</strong> para pagamento à vista via PIX.</p>
+                    <p>• Reserva da data com sinal de 30% e quitação até a semana do evento.</p>
+                    <p>• Parcelamento <strong>no cartão de crédito</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <div class="container">
+            <span class="eyebrow">Vamos conversar?</span>
+            <h2>Garanta a data da sua festa</h2>
+            <p class="section-desc">Envie uma mensagem para verificar disponibilidade e montar uma proposta sob medida.</p>
+            
+            <div class="redes-sociais">
+                <a href="https://wa.me/5534999858944" target="_blank" rel="noopener" class="btn-rede zap">
+                    <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+                </a>
+                <a href="https://instagram.com/joaov.fotografia" target="_blank" rel="noopener" class="btn-rede insta">
+                    <i class="fa-brands fa-instagram"></i> Seguir no Instagram
+                </a>
+            </div>
+
+            <div class="contato-info">
+                <p><i class="fa-solid fa-location-dot"></i> Patrocínio - MG e região</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 João Victor | Fotografia. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Modal (Lightbox) para ampliar qualquer imagem clicada -->
+    <div id="imageModal" class="modal" role="dialog" aria-modal="true">
+        <button class="close-modal" aria-label="Fechar imagem">&times;</button>
+        <img class="modal-content" id="imgExpanded" alt="Imagem ampliada">
+        <p id="modalCaption" class="modal-caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
